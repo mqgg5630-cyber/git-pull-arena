@@ -1,0 +1,21 @@
+{
+    "kind":  "laptop-link",
+    "repo":  "mqgg5630-cyber/git-pull-arena",
+    "branch":  "arena/01a10bfd-git-pull-arena",
+    "head_sha":  "c5982cfa5b4a7c2e2decaa059bc01a6cca330814",
+    "ok":  true,
+    "at_utc":  "2026-12-11T08:12:02Z",
+    "host":  "LAPTOP-R77M5D6M",
+    "gh_user":  "mqgg5630-cyber",
+    "relay_sha256":  "f183bcab4a6d277426dc265ba6ad6d9180b0ab2a5b75be6b5a97b42bcef7bf92",
+    "executors":  [
+                      "arena-desk-agent-sync=Running",
+                      "arena-link-relay=Running",
+                      "arena-link-watchdog=Ready",
+                      "git-sync-hub=Ready"
+                  ],
+    "queued_task":  "",
+    "request_id":  "",
+    "mode":  "read-write-probe",
+    "note":  "written by the laptop: this branch is reachable in both directions. nothing was executed for you; queued tasks are left for the relay."
+}
